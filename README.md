@@ -2,6 +2,10 @@
 
 Application de location de voitures construite avec Spring Boot, Docker, Kubernetes et Istio.
 
+## Réalisés par :
+- Wiem Ben Ameur
+- Yacine (nom de famille à compléter)
+
 ## Architecture
 
 Trois services communiquent entre eux :
