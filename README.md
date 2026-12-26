@@ -93,8 +93,8 @@ L'application est alors accessible sur `http://localhost:8090`.
 
 ## Images Docker
 
-Disponibles sur Docker Hub : [yacinelo38](https://hub.docker.com/u/yacinelo38)
+Disponibles sur le Docker Hub de [yacinelo38](https://hub.docker.com/u/yacinelo38) :
 
-- [car-service](https://hub.docker.com/r/yacinelo38/car-service)
-- [rental-service](https://hub.docker.com/r/yacinelo38/rental-service)
-- [notification-service](https://hub.docker.com/r/yacinelo38/notification-service)
+* [car-service](https://hub.docker.com/r/yacinelo38/car-service)
+* [rental-service](https://hub.docker.com/r/yacinelo38/rental-service)
+* [notification-service](https://hub.docker.com/r/yacinelo38/notification-service)
